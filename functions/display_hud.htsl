@@ -34,3 +34,6 @@ if (var car/drifting == 1.0 0.0) {
     var hud_mode = "&6&lDRIFTING" false
 }
 title "%var.player/hud_bar%" "%var.player/hud_mode%" 0 1 0
+var speedsq unset
+var hud_bar unset
+var hud_mode unset

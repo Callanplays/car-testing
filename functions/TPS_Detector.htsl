@@ -1,7 +1,7 @@
-if (var car/state/unix <= 0 0, !var car/state == 0) {
+if (var car/state/unix <= 0 0, !var car/state == 0 0) {
     var car/state = 0 false
     var car/hud_brake = "&8BRAKE" false
 }
-if (var car/state/unix > 0) {
+if (var car/state/unix > 0 0) {
     var car/state/unix -= 1 false
 }

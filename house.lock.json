@@ -1,18 +1,18 @@
 {
     "schemaVersion": 1,
     "houseUuid": "b463812a-2e48-4f81-b0e8-b680643a567a",
-    "scanHashVersion": 1,
-    "contentHashVersion": 2,
+    "scanHashVersion": 2,
+    "contentHashVersion": 6,
     "importables": {
         "FUNCTION:AA2": {
             "type": "FUNCTION",
             "identity": "AA2",
-            "hash": "0x1ece653c251e78",
+            "hash": "0x7f1f365757cc8",
             "listScanHashes": {
-                "actions": "0x1dbc48f0c0a9a1"
+                "actions": "0x1e82d47054fb08"
             },
             "listContentHashes": {
-                "actions": "0x109d21d7de6b4"
+                "actions": "0x1d35653d6c50e1"
             },
             "itemDependencies": {
                 "version": 1,
@@ -22,12 +22,12 @@
         "FUNCTION:AA3": {
             "type": "FUNCTION",
             "identity": "AA3",
-            "hash": "0x15cd156305f7e0",
+            "hash": "0x1a7f431123fe46",
             "listScanHashes": {
-                "actions": "0x1dbc48f0c0a9a1"
+                "actions": "0x1e82d47054fb08"
             },
             "listContentHashes": {
-                "actions": "0x8ded849397bd6"
+                "actions": "0x18d8d0656a5817"
             },
             "itemDependencies": {
                 "version": 1,
@@ -37,12 +37,12 @@
         "FUNCTION:AA4": {
             "type": "FUNCTION",
             "identity": "AA4",
-            "hash": "0xf6618fff93eee",
+            "hash": "0x12b8502bef38f0",
             "listScanHashes": {
-                "actions": "0x1dbc48f0c0a9a1"
+                "actions": "0x1e82d47054fb08"
             },
             "listContentHashes": {
-                "actions": "0xe40d71bd667ea"
+                "actions": "0x10e5efece286f8"
             },
             "itemDependencies": {
                 "version": 1,
@@ -52,12 +52,12 @@
         "FUNCTION:AA5": {
             "type": "FUNCTION",
             "identity": "AA5",
-            "hash": "0xb8e7c1745e59f",
+            "hash": "0x1124f1855ba214",
             "listScanHashes": {
-                "actions": "0x1dbc48f0c0a9a1"
+                "actions": "0x1e82d47054fb08"
             },
             "listContentHashes": {
-                "actions": "0x1da4b8bb5c8292"
+                "actions": "0xafa3d21ecc2f6"
             },
             "itemDependencies": {
                 "version": 1,
@@ -67,12 +67,12 @@
         "FUNCTION:apply_acceleration": {
             "type": "FUNCTION",
             "identity": "apply_acceleration",
-            "hash": "0x1156e1f4481dac",
+            "hash": "0x1b27c108c99a21",
             "listScanHashes": {
-                "actions": "0x1dbc48f0c0a9a1"
+                "actions": "0x1e82d47054fb08"
             },
             "listContentHashes": {
-                "actions": "0x1b9d76c9d907f3"
+                "actions": "0x15aea33c51a39f"
             },
             "itemDependencies": {
                 "version": 1,
@@ -83,12 +83,6 @@
             "type": "FUNCTION",
             "identity": "CA2",
             "hash": "0x1c319bb5c0d8e8",
-            "listScanHashes": {
-                "actions": "0x11cffe3db8e075"
-            },
-            "listContentHashes": {
-                "actions": "0x1a51c825888350"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
@@ -106,12 +100,6 @@
             "type": "FUNCTION",
             "identity": "CA3",
             "hash": "0x1b571fcdfffa4d",
-            "listScanHashes": {
-                "actions": "0x11cffe3db8e075"
-            },
-            "listContentHashes": {
-                "actions": "0xe4568500e39a7"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
@@ -129,12 +117,6 @@
             "type": "FUNCTION",
             "identity": "CA4",
             "hash": "0x15a8204aaa7956",
-            "listScanHashes": {
-                "actions": "0x11cffe3db8e075"
-            },
-            "listContentHashes": {
-                "actions": "0x1bedd87dd260fa"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
@@ -152,12 +134,6 @@
             "type": "FUNCTION",
             "identity": "CA5",
             "hash": "0xad0623fc73919",
-            "listScanHashes": {
-                "actions": "0x11cffe3db8e075"
-            },
-            "listContentHashes": {
-                "actions": "0x1a8e5668066d3f"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
@@ -175,12 +151,6 @@
             "type": "FUNCTION",
             "identity": "calculate_acceleration",
             "hash": "0x1e9e56b1493ae3",
-            "listScanHashes": {
-                "actions": "0x11cffe3db8e075"
-            },
-            "listContentHashes": {
-                "actions": "0x1b50c5f4a8756f"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
@@ -197,19 +167,22 @@
         "FUNCTION:DCW2": {
             "type": "FUNCTION",
             "identity": "DCW2",
-            "hash": "0x65b006a996c",
+            "hash": "0x4f97240a394b5",
             "listScanHashes": {
-                "actions": "0x5c6d3311cac04"
+                "actions": "0xcdf98422f2f71"
+            },
+            "listContentHashes": {
+                "actions": "0x162c072528ce17"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "white_wool"
+                            "kind": "vanilla",
+                            "id": "white_wool"
                         },
-                        "fingerprint": "0x99f30c6bae060"
+                        "fingerprint": "0x10c02fe3051118"
                     }
                 ]
             }
@@ -217,19 +190,22 @@
         "FUNCTION:DCW3": {
             "type": "FUNCTION",
             "identity": "DCW3",
-            "hash": "0xc25e1502e0c5a",
+            "hash": "0x153c3605e9048d",
             "listScanHashes": {
-                "actions": "0x5c6d3311cac04"
+                "actions": "0xcdf98422f2f71"
+            },
+            "listContentHashes": {
+                "actions": "0x162c072528ce17"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "white_wool"
+                            "kind": "vanilla",
+                            "id": "white_wool"
                         },
-                        "fingerprint": "0x99f30c6bae060"
+                        "fingerprint": "0x10c02fe3051118"
                     }
                 ]
             }
@@ -237,19 +213,22 @@
         "FUNCTION:DCW4": {
             "type": "FUNCTION",
             "identity": "DCW4",
-            "hash": "0x65133ec41b41",
+            "hash": "0x1fd1eebadb0116",
             "listScanHashes": {
-                "actions": "0x5c6d3311cac04"
+                "actions": "0xcdf98422f2f71"
+            },
+            "listContentHashes": {
+                "actions": "0x162c072528ce17"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "white_wool"
+                            "kind": "vanilla",
+                            "id": "white_wool"
                         },
-                        "fingerprint": "0x99f30c6bae060"
+                        "fingerprint": "0x10c02fe3051118"
                     }
                 ]
             }
@@ -257,19 +236,22 @@
         "FUNCTION:DCW5": {
             "type": "FUNCTION",
             "identity": "DCW5",
-            "hash": "0x13fd60cdcee703",
+            "hash": "0x115af534d9dbeb",
             "listScanHashes": {
-                "actions": "0x5c6d3311cac04"
+                "actions": "0xcdf98422f2f71"
+            },
+            "listContentHashes": {
+                "actions": "0x162c072528ce17"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "white_wool"
+                            "kind": "vanilla",
+                            "id": "white_wool"
                         },
-                        "fingerprint": "0x99f30c6bae060"
+                        "fingerprint": "0x10c02fe3051118"
                     }
                 ]
             }
@@ -277,19 +259,22 @@
         "FUNCTION:Display Car Wheels": {
             "type": "FUNCTION",
             "identity": "Display Car Wheels",
-            "hash": "0x492b66b6ed320",
+            "hash": "0x19075f66ff7c72",
             "listScanHashes": {
-                "actions": "0x5c6d3311cac04"
+                "actions": "0xcdf98422f2f71"
+            },
+            "listContentHashes": {
+                "actions": "0x162c072528ce17"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "white_wool"
+                            "kind": "vanilla",
+                            "id": "white_wool"
                         },
-                        "fingerprint": "0x99f30c6bae060"
+                        "fingerprint": "0x10c02fe3051118"
                     }
                 ]
             }
@@ -302,7 +287,7 @@
                 "actions": "0xf3fe370434c32"
             },
             "listContentHashes": {
-                "actions": "0xf652a7083a279"
+                "actions": "0x1f1651b49578f3"
             },
             "itemDependencies": {
                 "version": 1,
@@ -312,12 +297,12 @@
         "FUNCTION:Runner": {
             "type": "FUNCTION",
             "identity": "Runner",
-            "hash": "0x25955063d18b",
+            "hash": "0x9ace17c9465e3",
             "listScanHashes": {
-                "actions": "0x1a30667988c873"
+                "actions": "0x14134662258572"
             },
             "listContentHashes": {
-                "actions": "0x9e8283501cb04"
+                "actions": "0x164cb9bdc48ef5"
             },
             "itemDependencies": {
                 "version": 1,
@@ -327,12 +312,12 @@
         "FUNCTION:set_constants": {
             "type": "FUNCTION",
             "identity": "set_constants",
-            "hash": "0x3302eb59520cf",
+            "hash": "0x1049052f6ef453",
             "listScanHashes": {
-                "actions": "0x1a59dca8c0a7b1"
+                "actions": "0x10e4401a126d0f"
             },
             "listContentHashes": {
-                "actions": "0xe44d0c65ced6c"
+                "actions": "0x1fbb8e8edb0bf6"
             },
             "itemDependencies": {
                 "version": 1,
@@ -342,12 +327,12 @@
         "FUNCTION:TPS Detector": {
             "type": "FUNCTION",
             "identity": "TPS Detector",
-            "hash": "0x73473b9d38f20",
+            "hash": "0x1fc380cf73b3ab",
             "listScanHashes": {
                 "actions": "0x13abe7a39514eb"
             },
             "listContentHashes": {
-                "actions": "0xa42138ca68fba"
+                "actions": "0x19f2e248a85774"
             },
             "itemDependencies": {
                 "version": 1,
@@ -358,7 +343,6 @@
             "type": "ITEM",
             "identity": "black_wool",
             "hash": "0xb99143326c42",
-            "listScanHashes": {},
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -368,7 +352,6 @@
             "type": "ITEM",
             "identity": "red_wool",
             "hash": "0x143eeb50eaf560",
-            "listScanHashes": {},
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -378,7 +361,6 @@
             "type": "ITEM",
             "identity": "orange_wool",
             "hash": "0x6fe909fc4ca60",
-            "listScanHashes": {},
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -388,8 +370,6 @@
             "type": "ITEM",
             "identity": "yellow_wool",
             "hash": "0x7ad947e74c896",
-            "listScanHashes": {},
-            "listContentHashes": {},
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -399,9 +379,6 @@
             "type": "FUNCTION",
             "identity": "DH2",
             "hash": "0x47ba2147ecac8",
-            "listScanHashes": {
-                "actions": "0x2d77347cc9348"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -410,12 +387,12 @@
         "FUNCTION:display_hud": {
             "type": "FUNCTION",
             "identity": "display_hud",
-            "hash": "0x42942de4c8ade",
+            "hash": "0xb3fa00dfda475",
             "listScanHashes": {
-                "actions": "0x65b4f64643500"
+                "actions": "0xb5d59491437fa"
             },
             "listContentHashes": {
-                "actions": "0x6170aa54b2f09"
+                "actions": "0x487c068ab7430"
             },
             "itemDependencies": {
                 "version": 1,
@@ -443,9 +420,6 @@
             "type": "ITEM",
             "identity": "braeeekeekee",
             "hash": "0xa7b2dd08a5737",
-            "listScanHashes": {
-                "rightClickActions": "0x4782134e7314b"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -470,8 +444,6 @@
             "type": "ITEM",
             "identity": "white_wool",
             "hash": "0xb93fd1a0af28a",
-            "listScanHashes": {},
-            "listContentHashes": {},
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -480,12 +452,12 @@
         "FUNCTION:calculate_drive_input": {
             "type": "FUNCTION",
             "identity": "calculate_drive_input",
-            "hash": "0xe55858e4e3d7a",
+            "hash": "0x11f948d55318d8",
             "listScanHashes": {
-                "actions": "0x1b8652d45db57e"
+                "actions": "0xfd78f3c8bced"
             },
             "listContentHashes": {
-                "actions": "0x1620b596eddde5"
+                "actions": "0x1c80725cc3273d"
             },
             "itemDependencies": {
                 "version": 1,
@@ -495,12 +467,12 @@
         "FUNCTION:toggle_car": {
             "type": "FUNCTION",
             "identity": "toggle_car",
-            "hash": "0x1902b59b9e744c",
+            "hash": "0x904b6076a7cd0",
             "listScanHashes": {
                 "actions": "0x102550330558ff"
             },
             "listContentHashes": {
-                "actions": "0x147e01a58a4eb5"
+                "actions": "0xc121d316a471c"
             },
             "itemDependencies": {
                 "version": 1,
@@ -515,7 +487,7 @@
                 "actions": "0x13a161da374a1f"
             },
             "listContentHashes": {
-                "actions": "0x188ab977501175"
+                "actions": "0x1f6f603c39f413"
             },
             "itemDependencies": {
                 "version": 1,
@@ -530,7 +502,7 @@
                 "actions": "0x13a161da374a1f"
             },
             "listContentHashes": {
-                "actions": "0x1020f69d7ad218"
+                "actions": "0xa7267250bca1f"
             },
             "itemDependencies": {
                 "version": 1,
@@ -545,7 +517,7 @@
                 "actions": "0x13a161da374a1f"
             },
             "listContentHashes": {
-                "actions": "0x17b79c166be099"
+                "actions": "0x1ff7df08b007ea"
             },
             "itemDependencies": {
                 "version": 1,
@@ -560,7 +532,7 @@
                 "actions": "0x13a161da374a1f"
             },
             "listContentHashes": {
-                "actions": "0x1f7a84a7f81a74"
+                "actions": "0x6cd9880a76921"
             },
             "itemDependencies": {
                 "version": 1,
@@ -574,6 +546,9 @@
             "listScanHashes": {
                 "actions": "0xd67b56f7c3526"
             },
+            "listContentHashes": {
+                "actions": "0x9065311442231"
+            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -582,22 +557,22 @@
         "FUNCTION:force_accel": {
             "type": "FUNCTION",
             "identity": "force_accel",
-            "hash": "0x4a1c658a17f24",
+            "hash": "0x1835d730b55c6c",
             "listScanHashes": {
-                "actions": "0x25246ecabbc83"
+                "actions": "0x3ef4d128f1d2c"
             },
             "listContentHashes": {
-                "actions": "0x85c1cc036af06"
+                "actions": "0x5db67e41febaf"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "red_wool"
+                            "kind": "vanilla",
+                            "id": "red_wool"
                         },
-                        "fingerprint": "0x1d91b1567dc076"
+                        "fingerprint": "0xab295fc76ed5"
                     }
                 ]
             }
@@ -605,22 +580,22 @@
         "FUNCTION:FA2": {
             "type": "FUNCTION",
             "identity": "FA2",
-            "hash": "0x632e831a0315d",
+            "hash": "0x10f837819c196b",
             "listScanHashes": {
-                "actions": "0x25246ecabbc83"
+                "actions": "0x3ef4d128f1d2c"
             },
             "listContentHashes": {
-                "actions": "0x248e773eacbb7"
+                "actions": "0xbec08dfa91ea2"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "orange_wool"
+                            "kind": "vanilla",
+                            "id": "orange_wool"
                         },
-                        "fingerprint": "0x3dfdd6c0a76ad"
+                        "fingerprint": "0x125e9eb70b210c"
                     }
                 ]
             }
@@ -628,22 +603,22 @@
         "FUNCTION:FA3": {
             "type": "FUNCTION",
             "identity": "FA3",
-            "hash": "0x1e0140431fd37f",
+            "hash": "0x16a2f27eb485c8",
             "listScanHashes": {
-                "actions": "0x25246ecabbc83"
+                "actions": "0x3ef4d128f1d2c"
             },
             "listContentHashes": {
-                "actions": "0x73a0e6ae9610e"
+                "actions": "0x43f81cee2a776"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "yellow_wool"
+                            "kind": "vanilla",
+                            "id": "yellow_wool"
                         },
-                        "fingerprint": "0x186bbac3afe99d"
+                        "fingerprint": "0x1b3828bf3fbc46"
                     }
                 ]
             }
@@ -651,22 +626,22 @@
         "FUNCTION:FA4": {
             "type": "FUNCTION",
             "identity": "FA4",
-            "hash": "0xcc016344038f2",
+            "hash": "0x1a1997ea716594",
             "listScanHashes": {
-                "actions": "0x25246ecabbc83"
+                "actions": "0x3ef4d128f1d2c"
             },
             "listContentHashes": {
-                "actions": "0xbef84893ad3c9"
+                "actions": "0x1b12cc5bf5f6c4"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "orange_wool"
+                            "kind": "vanilla",
+                            "id": "orange_wool"
                         },
-                        "fingerprint": "0x3dfdd6c0a76ad"
+                        "fingerprint": "0x125e9eb70b210c"
                     }
                 ]
             }
@@ -674,22 +649,22 @@
         "FUNCTION:FA5": {
             "type": "FUNCTION",
             "identity": "FA5",
-            "hash": "0x10e3d35da90e82",
+            "hash": "0xfb26b3f9d975d",
             "listScanHashes": {
-                "actions": "0x25246ecabbc83"
+                "actions": "0x3ef4d128f1d2c"
             },
             "listContentHashes": {
-                "actions": "0x1de6ba0383c1b5"
+                "actions": "0x1cabd70e14ef6d"
             },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
                     {
                         "target": {
-                            "kind": "named",
-                            "name": "red_wool"
+                            "kind": "vanilla",
+                            "id": "red_wool"
                         },
-                        "fingerprint": "0x1d91b1567dc076"
+                        "fingerprint": "0xab295fc76ed5"
                     }
                 ]
             }
@@ -698,12 +673,6 @@
             "type": "FUNCTION",
             "identity": "model_toggle",
             "hash": "0x16a96d4da7c720",
-            "listScanHashes": {
-                "actions": "0x1b4dc1d5ddc830"
-            },
-            "listContentHashes": {
-                "actions": "0x71255cab31ab4"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -713,12 +682,6 @@
             "type": "ITEM",
             "identity": "model_toggle",
             "hash": "0x2dbaf449e3d79",
-            "listScanHashes": {
-                "rightClickActions": "0xfe7519fcd1fc0"
-            },
-            "listContentHashes": {
-                "rightClickActions": "0x1bf53f4b4dcf81"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": []
@@ -728,12 +691,6 @@
             "type": "FUNCTION",
             "identity": "zain_repro",
             "hash": "0xe1f7b1d67a554",
-            "listScanHashes": {
-                "actions": "0xbbda9edb87a42"
-            },
-            "listContentHashes": {
-                "actions": "0x1dec9af020630f"
-            },
             "itemDependencies": {
                 "version": 1,
                 "dependencies": [
@@ -750,12 +707,12 @@
         "FUNCTION:Ramp1": {
             "type": "FUNCTION",
             "identity": "Ramp1",
-            "hash": "0x137c185234b8af",
+            "hash": "0x11ceb5910afd43",
             "listScanHashes": {
-                "actions": "0x1bc4337d081450"
+                "actions": "0x136efbdf2e213b"
             },
             "listContentHashes": {
-                "actions": "0xb0a8ed8a11c3b"
+                "actions": "0x4880d8a19f7a0"
             },
             "itemDependencies": {
                 "version": 1,
@@ -765,12 +722,12 @@
         "FUNCTION:Ramp2": {
             "type": "FUNCTION",
             "identity": "Ramp2",
-            "hash": "0x1353a263bb46d2",
+            "hash": "0xdc22734d3c103",
             "listScanHashes": {
-                "actions": "0x1bc4337d081450"
+                "actions": "0x136efbdf2e213b"
             },
             "listContentHashes": {
-                "actions": "0xb0a8ed8a11c3b"
+                "actions": "0x4880d8a19f7a0"
             },
             "itemDependencies": {
                 "version": 1,
@@ -780,12 +737,12 @@
         "FUNCTION:Ramp3": {
             "type": "FUNCTION",
             "identity": "Ramp3",
-            "hash": "0x1a2a4ebcd8f154",
+            "hash": "0x70230e07f7723",
             "listScanHashes": {
-                "actions": "0x1bc4337d081450"
+                "actions": "0x136efbdf2e213b"
             },
             "listContentHashes": {
-                "actions": "0xb0a8ed8a11c3b"
+                "actions": "0x4880d8a19f7a0"
             },
             "itemDependencies": {
                 "version": 1,
@@ -795,12 +752,12 @@
         "FUNCTION:Ramp4": {
             "type": "FUNCTION",
             "identity": "Ramp4",
-            "hash": "0x1b16076756c2b9",
+            "hash": "0x538fc782fe8e9",
             "listScanHashes": {
-                "actions": "0x1bc4337d081450"
+                "actions": "0x136efbdf2e213b"
             },
             "listContentHashes": {
-                "actions": "0xb0a8ed8a11c3b"
+                "actions": "0x4880d8a19f7a0"
             },
             "itemDependencies": {
                 "version": 1,
@@ -810,12 +767,120 @@
         "FUNCTION:Ramp5": {
             "type": "FUNCTION",
             "identity": "Ramp5",
-            "hash": "0xb99a75097071e",
+            "hash": "0xc73feba4e0743",
             "listScanHashes": {
-                "actions": "0x1bc4337d081450"
+                "actions": "0x136efbdf2e213b"
             },
             "listContentHashes": {
-                "actions": "0xb0a8ed8a11c3b"
+                "actions": "0x4880d8a19f7a0"
+            },
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:acceleration_cleanup": {
+            "type": "FUNCTION",
+            "identity": "acceleration_cleanup",
+            "hash": "0xb607ef6b79828",
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:crash_check": {
+            "type": "FUNCTION",
+            "identity": "crash_check",
+            "hash": "0x1b0753900bde1c",
+            "listScanHashes": {
+                "actions": "0x6ec8ab603e322"
+            },
+            "listContentHashes": {
+                "actions": "0xcab501a0f7980"
+            },
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:hud_tick": {
+            "type": "FUNCTION",
+            "identity": "hud_tick",
+            "hash": "0xcd8162c3270cf",
+            "listScanHashes": {
+                "actions": "0x15db7212d5c4c1"
+            },
+            "listContentHashes": {
+                "actions": "0x1540a078c44338"
+            },
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:stop_check": {
+            "type": "FUNCTION",
+            "identity": "stop_check",
+            "hash": "0x1f64e623196ab8",
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:HT2": {
+            "type": "FUNCTION",
+            "identity": "HT2",
+            "hash": "0xcc186a0075cb4",
+            "listScanHashes": {
+                "actions": "0x15db7212d5c4c1"
+            },
+            "listContentHashes": {
+                "actions": "0x1540a078c44338"
+            },
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:HT3": {
+            "type": "FUNCTION",
+            "identity": "HT3",
+            "hash": "0x17a1e21d78fef2",
+            "listScanHashes": {
+                "actions": "0x15db7212d5c4c1"
+            },
+            "listContentHashes": {
+                "actions": "0x1540a078c44338"
+            },
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:HT4": {
+            "type": "FUNCTION",
+            "identity": "HT4",
+            "hash": "0x8e58ced1a6b9f",
+            "listScanHashes": {
+                "actions": "0x15db7212d5c4c1"
+            },
+            "listContentHashes": {
+                "actions": "0x1540a078c44338"
+            },
+            "itemDependencies": {
+                "version": 1,
+                "dependencies": []
+            }
+        },
+        "FUNCTION:HT5": {
+            "type": "FUNCTION",
+            "identity": "HT5",
+            "hash": "0x1df52defa74abc",
+            "listScanHashes": {
+                "actions": "0x15db7212d5c4c1"
+            },
+            "listContentHashes": {
+                "actions": "0x1540a078c44338"
             },
             "itemDependencies": {
                 "version": 1,

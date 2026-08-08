@@ -6,6 +6,8 @@ if () {
     var ramp_speed = "%var.player/fwd_chk%D" false
     var car/y_tick = "%var.player/ramp_y%D" false
 }
+var observed_vy = 0.0 false
+var ramp_add = 0.0 false
 if (var car/airborne == 1.0 0.0) {
     var car/vy += "%var.player/car/gravity%D" false
 } else {
@@ -66,4 +68,3 @@ var ramp_cmd unset
 var observed_vy unset
 var ramp_speed unset
 var ramp_add unset
-

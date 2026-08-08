@@ -37,6 +37,17 @@ if () {
     var tempb -= "%var.player/wheel_offset_z 0.0%D" true
 }
 dropItem white_wool Custom_Coordinates "%var.player/tempa% %var.player/cary% %var.player/tempb%" false true false false 1 100
+var wheel_offset_x unset
+var wheel_offset_z unset
+var carx unset
+var cary unset
+var carz unset
+var lead_x unset
+var lead_z unset
+var nose_x unset
+var nose_z unset
+var tempa unset
+var tempb unset
 if () {
     var tempa = "%var.player/carx 0.0%D" true
     var tempa -= "%var.player/cardirx 0.0%D" true

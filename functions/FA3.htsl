@@ -38,12 +38,12 @@ if () {
     var car/traction = "%var.player/slip_ratio_sq%D" false
     var is_drift = 0.0 false
     var car/drifting = 0.0 false
-    var curr_turn_str = "%var.player/car/fg_turn%D" false
+    var steer_str = "%var.player/car/fg_turn%D" false
     var side_retention = "%var.player/car/grip_base%D" false
     var grip_extra = "%var.player/slip_ratio_sq%D" false
     var grip_extra *= "%var.player/car/grip_gain%D" false
     var side_retention += "%var.player/grip_extra%D" false
-    var curr_fric = "%var.player/car/friction%D" false
+    var roll_fric = "%var.player/car/friction%D" false
 }
 if (var side_retention > %var.player/car/grip_max% 0.0) {
     var side_retention = "%var.player/car/grip_max%D" false
@@ -51,41 +51,22 @@ if (var side_retention > %var.player/car/grip_max% 0.0) {
 if (var car/drift_req == 1.0 0.0, var speedsq > %var.player/car/bd_minspd% 0.0) {
     var is_drift = 1.0 false
     var car/drifting = 1.0 false
-    var curr_turn_str = "%var.player/car/drift_str%D" false
-    var curr_fric = "%var.player/car/drift_frc%D" false
+    var steer_str = "%var.player/car/drift_str%D" false
+    var roll_fric = "%var.player/car/drift_frc%D" false
 }
 if (var was_drift == 1.0 0.0, var slip_ratio_sq > %var.player/car/drift_exit2% 0.0, var speedsq > %var.player/car/bd_minspd% 0.0) {
     var is_drift = 1.0 false
     var car/drifting = 1.0 false
-    var curr_turn_str = "%var.player/car/drift_str%D" false
-    var curr_fric = "%var.player/car/drift_frc%D" false
+    var steer_str = "%var.player/car/drift_str%D" false
+    var roll_fric = "%var.player/car/drift_frc%D" false
 }
-var curr_turn_str *= "%var.player/car/air_steer%D" false
-var curr_fric *= "%var.player/car/air_steer%D" false
+var steer_str *= "%var.player/car/air_steer%D" false
+var roll_fric *= "%var.player/car/air_steer%D" false
 var is_drift *= "%var.player/car/air_steer%D" false
 var car/drifting *= "%var.player/car/air_steer%D" false
 var car/drift_req = 0.0 false
 if (var was_drift == 0.0 0.0, var car/drifting == 1.0 0.0) {
     sound "random.fizz" 1 0.6 Invokers_Location
-}
-var car/hud_grip = "&8■■■■■" false
-if (var car/traction >= 0.0025 0.0) {
-    var car/hud_grip = "&a■&8■■■■" false
-}
-if (var car/traction >= 0.01 0.0) {
-    var car/hud_grip = "&a■■&8■■■" false
-}
-if (var car/traction >= 0.0225 0.0) {
-    var car/hud_grip = "&a■■&e■&8■■" false
-}
-if (var car/traction >= 0.04 0.0) {
-    var car/hud_grip = "&a■■&e■■&8■" false
-}
-if (var car/traction >= 0.0625 0.0) {
-    var car/hud_grip = "&a■■&e■■&c■" false
-}
-if (var car/drifting == 1.0 0.0) {
-    var car/hud_grip = "&c■■■■■" false
 }
 if (var is_drift == 1.0 0.0, var abs_slip >= 0.01 0.0) {
     var force = "%var.player/car/drift_force%D" false

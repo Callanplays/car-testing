@@ -31,6 +31,8 @@ if () {
     var car/vx = 0.0 false
     var car/vy = 0.0 false
     var car/vz = 0.0 false
+    var car/state = 0 false
+    var car/state/unix = 0 false
     var cardirx = 0.0 false
     var cardirz = 1.0 false
     var pcardirx = -1.0 false
@@ -48,7 +50,7 @@ if () {
     var car/sc = 1.0 false
     var car/throttle = 0.0 false
     var car/debug = "%var.player/car/debug 0%D" false
-    var car/ver = 42 false
+    var car/ver = 44 false
 }
 if () {
     var car/vel_scale = 0.1 false

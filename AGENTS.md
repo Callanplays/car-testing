@@ -1,3 +1,26 @@
+## Project rules (Car Testing)
+
+- **4-tick function cooldown**: a Housing function cannot run for the same
+  player more than once every 4 ticks — repeat calls during cooldown are
+  *silently skipped* (see `.htsw/housing/functions.md`). The Runner cycle
+  executes on 5 consecutive ticks, which is why every per-tick function
+  exists as 5 near-identical siblings (`force_accel`+`FA2-5`,
+  `apply_acceleration`+`AA2-5`, `CDI2-5`, `DCW2-5`, `Ramp1-5`,
+  `hud_tick`+`HT2-5`). NEVER factor per-tick logic into a single shared
+  helper function called from multiple siblings or called repeatedly by
+  Runner — it will silently skip most invocations. Once-per-cycle helpers
+  (e.g. `crash_check`) are fine.
+- **Sibling invariant**: family members must stay identical except their
+  sibling `function` calls and the spark wool colors in the FA files. Any
+  edit to one member applies to all 5. (Exception: the base
+  `calculate_drive_input` additionally calls `crash_check` once per cycle.)
+- **Limits**: max 25 Conditional actions per function; `htsw check` catches
+  violations.
+- **Version handshake**: `set_constants` writes `car/ver` and `Runner`
+  checks it — the two numbers must be bumped together, or `set_constants`
+  re-runs every cycle and zeroes the car's velocity (feels like the car
+  "lurching" and never accelerating).
+
 <!-- htsw:guides START -->
 ## HTSW + Housing docs
 
@@ -50,11 +73,14 @@ HTSL (Housing Text Scripting Language) is the markup language used by HTSW to
 - Basic syntax: `.htsw/htsw/htsl/basic-syntax.md`
 - Actions: `.htsw/htsw/htsl/actions.md`
 - Conditions: `.htsw/htsw/htsl/conditions.md`
+- Vanilla item names: `.htsw/htsw/vanilla-item-names.md`
 
 #### Agent workflows
 
+Read these workflows before writing code.
 - Project structure and validation: `.htsw/agents/htsw-project-structure.md`
 - Live import queue: `.htsw/agents/htsw-import-queue.md`
+- Writing import-efficient HTSL: `.htsw/agents/writing-import-efficient-htsl.md`
 - Common Housing patterns: `.htsw/agents/list-of-common-patterns.md`
 
 #### Essential commands

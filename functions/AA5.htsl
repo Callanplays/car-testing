@@ -16,7 +16,7 @@ function CDI5 false
 if () {
     var t = "%var.player/det%D" false
     var t /= "%var.player/car/steer_sin%D" false
-    var t *= "%var.player/curr_turn_str%D" false
+    var t *= "%var.player/steer_str%D" false
     var spd_band = 0.7 false
     var bd_det = "%var.player/det%D" false
     var bd_det /= "%var.player/car/steer_sin%D" false
@@ -29,11 +29,11 @@ if () {
     var temp1 unset
 }
 if (var steer_dot < %var.player/car/steer_cos% 0.0, var det > 0.0 0.0) {
-    var t = "%var.player/curr_turn_str%D" false
+    var t = "%var.player/steer_str%D" false
     var bd_det = 1.0 false
 }
 if (var steer_dot < %var.player/car/steer_cos% 0.0, var det < 0.0 0.0) {
-    var t = "%var.player/curr_turn_str%D" false
+    var t = "%var.player/steer_str%D" false
     var t *= -1.0 false
     var bd_det = -1.0 false
 }
@@ -54,19 +54,6 @@ if (var speedsq > 64.0 0.0) {
 }
 if (var bd_det < 0.0) {
     var bd_det *= -1.0 false
-}
-var car/hud_steer = "&8■■■■" false
-if (var bd_det >= 0.25 0.0) {
-    var car/hud_steer = "&a■&8■■■" false
-}
-if (var bd_det >= 0.5 0.0) {
-    var car/hud_steer = "&a■■&8■■" false
-}
-if (var bd_det >= 0.75 0.0) {
-    var car/hud_steer = "&a■■■&e■" false
-}
-if (var bd_det >= 0.95 0.0) {
-    var car/hud_steer = "&e■■■■" false
 }
 if (var car/state == 2 0.0, var is_drift == 0.0 0.0, var speedsq > %var.player/car/bd_minspd% 0.0, var bd_det > %var.player/car/bd_thr% 0.0) {
     var spd_band *= "%var.player/car/bd_kick%D" false
@@ -168,7 +155,7 @@ if () {
 }
 if () {
     var retention = 1.0 false
-    var retention -= "%var.player/curr_fric%D" false
+    var retention -= "%var.player/roll_fric%D" false
     var new_vx *= "%var.player/retention%D" false
     var new_vz *= "%var.player/retention%D" false
     var drag = "%var.player/speedsq%D" false
@@ -177,6 +164,11 @@ if () {
 if () {
     var temp1 = 1.0 false
     var temp1 -= "%var.player/drag%D" false
+}
+if (var temp1 < 0.0 0.0) {
+    var temp1 = 0.0 false
+}
+if () {
     var new_vx *= "%var.player/temp1%D" false
     var new_vz *= "%var.player/temp1%D" false
     var car/pred_x += "%var.player/new_vx%D" false
@@ -187,14 +179,26 @@ if () {
 var car/vx = "%var.player/new_vx%" false
 var car/vz = "%var.player/new_vz%" false
 changeVelocity %var.player/car/vx% %var.player/car/vy% %var.player/car/vz%
-var new_vx unset
-var new_vz unset
-var accel_fwd unset
-var fwd_chk unset
-var det unset
-var is_drift unset
-var fwd_speed unset
-var lat_speed unset
-var side_retention unset
-var curr_fric unset
+if () {
+    var t unset
+    var t_sq unset
+    var p_erpx unset
+    var p_erpz unset
+    var c_new_x unset
+    var c_new_z unset
+    var heading_sq unset
+    var norm_scale unset
+    var retention unset
+    var new_vx unset
+    var new_vz unset
+    var accel_fwd unset
+    var fwd_chk unset
+    var det unset
+    var is_drift unset
+    var fwd_speed unset
+    var lat_speed unset
+    var side_retention unset
+    var steer_str unset
+    var roll_fric unset
+}
 function DCW5 false

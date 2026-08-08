@@ -120,6 +120,13 @@
             "actions": "calculate_drive_input.htsl"
         },
         {
+            "name": "crash_check",
+            "icon": {
+                "item": "minecraft:map"
+            },
+            "actions": "crash_check.htsl"
+        },
+        {
             "name": "CDI2",
             "icon": {
                 "item": "minecraft:map"
@@ -195,6 +202,41 @@
                 "item": "minecraft:compass"
             },
             "actions": "initialize_car_heading.htsl"
+        },
+        {
+            "name": "hud_tick",
+            "icon": {
+                "item": "minecraft:map"
+            },
+            "actions": "hud_tick.htsl"
+        },
+        {
+            "name": "HT2",
+            "icon": {
+                "item": "minecraft:map"
+            },
+            "actions": "HT2.htsl"
+        },
+        {
+            "name": "HT3",
+            "icon": {
+                "item": "minecraft:map"
+            },
+            "actions": "HT3.htsl"
+        },
+        {
+            "name": "HT4",
+            "icon": {
+                "item": "minecraft:map"
+            },
+            "actions": "HT4.htsl"
+        },
+        {
+            "name": "HT5",
+            "icon": {
+                "item": "minecraft:map"
+            },
+            "actions": "HT5.htsl"
         },
         {
             "name": "Runner",
