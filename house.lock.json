@@ -2,7 +2,7 @@
     "schemaVersion": 1,
     "houseUuid": "b463812a-2e48-4f81-b0e8-b680643a567a",
     "scanHashVersion": 2,
-    "contentHashVersion": 6,
+    "contentHashVersion": 7,
     "importables": {
         "FUNCTION:AA2": {
             "type": "FUNCTION",
